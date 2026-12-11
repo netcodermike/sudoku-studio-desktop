@@ -67,3 +67,5 @@ Use the exact platform/toolchain above. Preserve originals and use synthetic fix
 Read [contributing](CONTRIBUTING.md) before changing the app, and [security/privacy](SECURITY.md) before supplying private data. Use synthetic fixtures for tests. No telemetry, paid API key, or account is required by the app itself. Dependencies, when present, are stated in Requirements.
 
 [MIT license](LICENSE), copyright 2026 netcodermike.
+
+The web edition displays candidate digits for the selected square and lets you undo an entry or hint. Arrow keys stop at the board edges. The Swing edition’s **Clear entries** restores the same puzzle without generating a replacement.
